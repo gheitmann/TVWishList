@@ -10,7 +10,8 @@
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <RootNamespace>TvWishList</RootNamespace>
     <AssemblyName>TvWishListTV30</AssemblyName>
-    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <GenerateSerializationAssemblies>Off</GenerateSerializationAssemblies>
     <FileAlignment>512</FileAlignment>
     <FileUpgradeFlags>
     </FileUpgradeFlags>
@@ -40,39 +41,39 @@
   <ItemGroup>
     <Reference Include="Common.Utils, Version=1.10.0.0, Culture=neutral, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>bin\Release\Common.Utils.dll</HintPath>
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Common.Utils.dll</HintPath>
     </Reference>
     <Reference Include="Gentle.Common, Version=1.5.0.29113, Culture=neutral, PublicKeyToken=80b5de62e27be49b, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>bin\Release\Gentle.Common.dll</HintPath>
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Gentle.Common.dll</HintPath>
     </Reference>
     <Reference Include="Gentle.Framework, Version=1.5.0.29113, Culture=neutral, PublicKeyToken=80b5de62e27be49b, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>bin\Release\Gentle.Framework.dll</HintPath>
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Gentle.Framework.dll</HintPath>
     </Reference>
     <Reference Include="Gentle.Provider.MySQL, Version=1.5.0.29113, Culture=neutral, PublicKeyToken=80b5de62e27be49b, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>bin\Release\Gentle.Provider.MySQL.dll</HintPath>
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Gentle.Provider.MySQL.dll</HintPath>
     </Reference>
     <Reference Include="Gentle.Provider.SQLServer, Version=1.5.0.29113, Culture=neutral, PublicKeyToken=80b5de62e27be49b, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>bin\Release\Gentle.Provider.SQLServer.dll</HintPath>
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Gentle.Provider.SQLServer.dll</HintPath>
     </Reference>
     <Reference Include="MySql.Data, Version=5.1.7.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>bin\Release\MySql.Data.dll</HintPath>
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\MySql.Data.dll</HintPath>
     </Reference>
     <Reference Include="PluginBase, Version=1.10.0.0, Culture=neutral, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>bin\Release\PluginBase.dll</HintPath>
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal TV Server\PluginBase.dll</HintPath>
     </Reference>
     <Reference Include="PowerScheduler.Interfaces, Version=1.10.0.0, Culture=neutral, processorArchitecture=x86">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>bin\Release\PowerScheduler.Interfaces.dll</HintPath>
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\PowerScheduler.Interfaces.dll</HintPath>
     </Reference>
     <Reference Include="SetupControls, Version=1.10.0.0, Culture=neutral, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>bin\Release\SetupControls.dll</HintPath>
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal TV Server\SetupControls.dll</HintPath>
     </Reference>
     <Reference Include="System" />
     <Reference Include="System.Core">
@@ -90,23 +91,23 @@
     <Reference Include="System.Xml" />
     <Reference Include="TvBusinessLayer, Version=1.10.0.0, Culture=neutral, processorArchitecture=x86">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>bin\Release\TvBusinessLayer.dll</HintPath>
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\TvBusinessLayer.dll</HintPath>
     </Reference>
     <Reference Include="TvControl, Version=1.10.0.0, Culture=neutral, processorArchitecture=x86">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>bin\Release\TvControl.dll</HintPath>
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\TvControl.dll</HintPath>
     </Reference>
     <Reference Include="TVDatabase, Version=1.10.0.0, Culture=neutral, processorArchitecture=x86">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>bin\Release\TVDatabase.dll</HintPath>
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\TVDatabase.dll</HintPath>
     </Reference>
     <Reference Include="TVLibrary, Version=1.10.0.0, Culture=neutral, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>bin\Release\TVLibrary.dll</HintPath>
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal TV Server\TVLibrary.dll</HintPath>
     </Reference>
     <Reference Include="TvLibrary.Interfaces, Version=1.10.0.0, Culture=neutral, processorArchitecture=x86">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>bin\Release\TvLibrary.Interfaces.dll</HintPath>
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\TvLibrary.Interfaces.dll</HintPath>
     </Reference>
   </ItemGroup>
   <ItemGroup>

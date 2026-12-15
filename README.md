@@ -1,8 +1,57 @@
-TvWishList
-==========
+# TVWishList for MediaPortal 1.39
 
-<<<<<<< HEAD
-MediaPortal Plugin
-=======
-MediaPortal Plugin
->>>>>>> e7e2dc03a45c9e12476dc828be92bfbb57130bda
+TvWishList watches the EPG against a wish list (keywords, title, genre, ...) and
+records matching broadcasts, sends e-mail / EventGhost notifications and keeps
+the result messages. It consists of two parts:
+
+- **TvWishListMP** - the MediaPortal client plugin (window plugin with the
+  wish-list configuration screens)
+- **TvWishListTV30** - the TV Server plugin that evaluates the wishes against
+  the EPG and triggers the recordings
+
+This repository is an **unofficial MediaPortal 1.39 port** of TvWishList 1.4.5
+(author huha; original source `github.com/huha001/TvWishList`).
+
+## Version and package
+
+| Item | Value |
+|---|---|
+| Version | **1.4.5.999** (upstream assembly 1.4.5.0) |
+| Package | `dist/TVWishList-1.4.5.999-MP139.mpe1` - 12 payload files, 264.288 B |
+| Client plugin | `%Plugins%\Windows\TvWishListMP.dll` - AnyCPU, 217.088 B, .NET 4.7.2 |
+| TV Server plugin | `%TvServerPlugins%\TvWishListTV30.dll` - AnyCPU, 324.608 B |
+| Languages | `%Language%\TVWishListMP\strings_{ca,de,en,es,fr,id,lt,nl,sk,sv}.xml` |
+
+## Port changes
+
+- HintPaths of both projects re-pointed to the 1.39 client / TV Server folders
+  (`Gentle.*`, `MySql.Data`, `TvBusinessLayer`, `TvControl`, ...), .NET 4.0 -> 4.7.2,
+  `GenerateSerializationAssemblies=Off`.
+- Client `CompatibleVersion("1.39.0.0", "1.1.6.27644")`.
+- New minimal installer (upstream shipped an Install.exe bundle with binaries for
+  MP 1.0-1.4.5, MP2 and old skins): client plugin, languages, TV Server plugin;
+  version 1.4.5.999, MediaPortal dependency 1.4.0.0 - 1.999 (warning only).
+
+## Verification
+
+| Check | Result |
+|---|---|
+| Build x64 (MSBuild, Build Tools 18) | 0 errors - `TvWishListMP.dll` 0.6 warnings / `TvWishListTV30.dll` 0 errors, 6 warnings, both AnyCPU |
+| Client x64 | `TvWishListMP.dll file version: 1.4.5.0`, all GUI windows initialise, `End loading` 553 ms (239 ms direct), no errors |
+| Client x86 | same, `End loading` 715 ms, no errors |
+| Package install (x64) | 22 files written; client plugin loads from the installed files |
+
+Notes:
+- TvWishListMP talks to the TV Server database through the TV Server libraries
+  (`TvBusinessLayer.dll`, `Gentle.*`, `MySql.Data.dll`) that a normal MediaPortal
+  installation puts next to `MediaPortal.exe`; the portable test client received
+  those files from the installed 1.39 program folder. The language folder
+  `%Language%\TVWishListMP` is required (the package installs it) - without it the
+  windows log "Error initializing window ... Ein Teil des Pfades ... konnte nicht
+  gefunden werden".
+- The TV Server plugin compiles against the 1.39 TV Server libraries, but no
+  TV Server runtime test was performed (no portable TV Server test setup).
+- Skin files of the package are for the old Blue3/DefaultWide skins; 1.39 skins
+  supply their own `TvWishListMP*.xml`.
+
+Origin and licence: see `NOTICE.md`.
