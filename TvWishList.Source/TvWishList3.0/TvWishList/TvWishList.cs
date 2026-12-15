@@ -176,7 +176,7 @@ namespace MediaPortal.Plugins.TvWishList
         /// <summary>
         /// returns the version of the plugin
         /// </summary>
-        public string Version { get { return "1.4.5.0"; } }
+        public string Version { get { return "1.4.6.0"; } }
 
         /// <summary>
         /// returns the author of the plugin
@@ -1574,7 +1574,7 @@ namespace MediaPortal.Plugins.TvWishList
                         PipeDirection.InOut, PipeOptions.None,
                         TokenImpersonationLevel.Impersonation);
 
-                    pipeClient.Connect();
+                    pipeClient.Connect(500); // MP1.39 fix: do not block TV Server shutdown if the dummy pipe never appears
                 }
                 catch (Exception exc)
                 { 

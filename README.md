@@ -16,8 +16,8 @@ This repository is an **unofficial MediaPortal 1.39 port** of TvWishList 1.4.5
 
 | Item | Value |
 |---|---|
-| Version | **1.4.5.999** (upstream assembly 1.4.5.0) |
-| Package | `dist/TVWishList-1.4.5.999-MP139.mpe1` - 12 payload files, 264.288 B |
+| Version | **1.4.6.999** (upstream assembly 1.4.6.0) |
+| Package | `dist/TVWishList-1.4.6.999-MP139.mpe1` - 12 payload files, 264.445 B, SHA-256 `fba7dc53f0090e28cd7145214dc08a2a74f8dfa84a0f842a39cf50ea9e6630ea` |
 | Client plugin | `%Plugins%\Windows\TvWishListMP.dll` - AnyCPU, 217.088 B, .NET 4.7.2 |
 | TV Server plugin | `%TvServerPlugins%\TvWishListTV30.dll` - AnyCPU, 324.608 B |
 | Languages | `%Language%\TVWishListMP\strings_{ca,de,en,es,fr,id,lt,nl,sk,sv}.xml` |
@@ -30,7 +30,7 @@ This repository is an **unofficial MediaPortal 1.39 port** of TvWishList 1.4.5
 - Client `CompatibleVersion("1.39.0.0", "1.1.6.27644")`.
 - New minimal installer (upstream shipped an Install.exe bundle with binaries for
   MP 1.0-1.4.5, MP2 and old skins): client plugin, languages, TV Server plugin;
-  version 1.4.5.999, MediaPortal dependency 1.4.0.0 - 1.999 (warning only).
+  version 1.4.6.999, MediaPortal dependency 1.4.0.0 - 1.999 (warning only).
 
 ## Verification
 
@@ -55,3 +55,18 @@ Notes:
   supply their own `TvWishListMP*.xml`.
 
 Origin and licence: see `NOTICE.md`.
+
+## Real TV Server verification (1.39 x64, 1.4.6.999)
+
+The TV Server plugin was tested in the real `TVService` x64 v1.39.0.0 (production install, allowed
+for testing; restored afterwards): it loads (`PluginManager: Loaded TvWishList`), starts
+(`Plugin: TvWishList started`, writes its settings to the Setting table) and - after the fix below -
+stops cleanly.
+
+**Bug fixed in 1.4.6.999:** `StopServer()` called `pipeClient.Connect()` on its dummy named pipe
+*without timeout*. When no pipe server was listening anymore, `Connect()` waited forever, so
+`TVService` hung in `STOP_PENDING` on every shutdown (reproduced: service alone with TvWishList
+enabled blocked > 2 minutes). The call is now bounded (`Connect(500)`): the service stops in about
+0.5 s (`TvWishList stopped` in its log, `TV Service: stopped`). The TV Server DLL is now built
+AnyCPU (the project default `PlatformTarget x86` caused a `BadImageFormatException` in the x64
+TVService).

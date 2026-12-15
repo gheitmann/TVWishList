@@ -1051,3 +1051,33 @@ H:\User Daten\Visual C# Projects\TvWishList\TvWishListGitRepository\TvWishList\T
 H:\User Daten\Visual C# Projects\TvWishList\TvWishListGitRepository\TvWishList\TvWishList.Source\TvWishList3.0\TvWishList\obj\Release\TvWishListTV30.dll
 H:\User Daten\Visual C# Projects\TvWishList\TvWishListGitRepository\TvWishList\TvWishList.Source\TvWishList3.0\TvWishList\obj\Release\TvWishListTV30.pdb
 H:\User Daten\Visual C# Projects\TvWishList\TvWishListGitRepository\TvWishList\TvWishList.Source\TvWishList3.0\TvWishList\obj\Release\TvWishList.csprojResolveAssemblyReference.cache
+C:\OpenCode\TVWishList\TvWishList.Source\TvWishList3.0\TvWishList\bin\Release\TvWishListTV30.dll
+C:\OpenCode\TVWishList\TvWishList.Source\TvWishList3.0\TvWishList\bin\Release\TvWishListTV30.pdb
+C:\OpenCode\TVWishList\TvWishList.Source\TvWishList3.0\TvWishList\bin\Release\Common.Utils.dll
+C:\OpenCode\TVWishList\TvWishList.Source\TvWishList3.0\TvWishList\bin\Release\Gentle.Common.dll
+C:\OpenCode\TVWishList\TvWishList.Source\TvWishList3.0\TvWishList\bin\Release\Gentle.Framework.dll
+C:\OpenCode\TVWishList\TvWishList.Source\TvWishList3.0\TvWishList\bin\Release\Gentle.Provider.MySQL.dll
+C:\OpenCode\TVWishList\TvWishList.Source\TvWishList3.0\TvWishList\bin\Release\Gentle.Provider.SQLServer.dll
+C:\OpenCode\TVWishList\TvWishList.Source\TvWishList3.0\TvWishList\bin\Release\MySql.Data.dll
+C:\OpenCode\TVWishList\TvWishList.Source\TvWishList3.0\TvWishList\bin\Release\PluginBase.dll
+C:\OpenCode\TVWishList\TvWishList.Source\TvWishList3.0\TvWishList\bin\Release\PowerScheduler.Interfaces.dll
+C:\OpenCode\TVWishList\TvWishList.Source\TvWishList3.0\TvWishList\bin\Release\SetupControls.dll
+C:\OpenCode\TVWishList\TvWishList.Source\TvWishList3.0\TvWishList\bin\Release\TvBusinessLayer.dll
+C:\OpenCode\TVWishList\TvWishList.Source\TvWishList3.0\TvWishList\bin\Release\TvControl.dll
+C:\OpenCode\TVWishList\TvWishList.Source\TvWishList3.0\TvWishList\bin\Release\TVDatabase.dll
+C:\OpenCode\TVWishList\TvWishList.Source\TvWishList3.0\TvWishList\bin\Release\TVLibrary.dll
+C:\OpenCode\TVWishList\TvWishList.Source\TvWishList3.0\TvWishList\bin\Release\TvLibrary.Interfaces.dll
+C:\OpenCode\TVWishList\TvWishList.Source\TvWishList3.0\TvWishList\bin\Release\log4net.dll
+C:\OpenCode\TVWishList\TvWishList.Source\TvWishList3.0\TvWishList\bin\Release\Gentle.Provider.MySQL.Interceptor.dll
+C:\OpenCode\TVWishList\TvWishList.Source\TvWishList3.0\TvWishList\bin\Release\DirectShowLib.dll
+C:\OpenCode\TVWishList\TvWishList.Source\TvWishList3.0\TvWishList\bin\Release\UPnP.dll
+C:\OpenCode\TVWishList\TvWishList.Source\TvWishList3.0\TvWishList\bin\Release\TvLibrary.Utils.dll
+C:\OpenCode\TVWishList\TvWishList.Source\TvWishList3.0\TvWishList\bin\Release\HttpServer.dll
+C:\OpenCode\TVWishList\TvWishList.Source\TvWishList3.0\TvWishList\bin\Release\MediaPortal.Utilities.dll
+C:\OpenCode\TVWishList\TvWishList.Source\TvWishList3.0\TvWishList\obj\Release\TvWishList.csproj.AssemblyReference.cache
+C:\OpenCode\TVWishList\TvWishList.Source\TvWishList3.0\TvWishList\obj\Release\MediaPortal.Plugins.TvWishList.Setup.TvWishListSetup.resources
+C:\OpenCode\TVWishList\TvWishList.Source\TvWishList3.0\TvWishList\obj\Release\TvWishList.csproj.GenerateResource.cache
+C:\OpenCode\TVWishList\TvWishList.Source\TvWishList3.0\TvWishList\obj\Release\TvWishList.csproj.CoreCompileInputs.cache
+C:\OpenCode\TVWishList\TvWishList.Source\TvWishList3.0\TvWishList\obj\Release\TvWishList.csproj.Up2Date
+C:\OpenCode\TVWishList\TvWishList.Source\TvWishList3.0\TvWishList\obj\Release\TvWishListTV30.dll
+C:\OpenCode\TVWishList\TvWishList.Source\TvWishList3.0\TvWishList\obj\Release\TvWishListTV30.pdb

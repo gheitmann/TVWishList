@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""TVWishList 1.4.5.999: eigenes MpeIndex-Template (Client-Plugin, Sprache, TV-Server-Plugin)."""
+"""TVWishList 1.4.6.999: eigenes MpeIndex-Template (Client-Plugin, Sprache, TV-Server-Plugin)."""
 from __future__ import annotations
 
 import copy
@@ -11,7 +11,7 @@ ROOT = r"C:\OpenCode\TVWishList"
 SECTIONS = r"C:\OpenCode\MPCleaner\packaging\sections.xml"
 OUT = os.path.join(ROOT, "packaging", "template.xml")
 NS = uuid.UUID("2f7f3c1a-8b1e-4e1a-9c3d-5d2f6a7b8c90")
-VERSION = (1, 4, 5, 999)
+VERSION = (1, 4, 6, 999)
 
 FILES = [
     (r"build\x64\TvWishListMP.dll", "%Plugins%\\Windows\\TvWishListMP.dll", "MP client plugin (window plugin)"),
@@ -55,7 +55,7 @@ for el in sections.iter("Value"):
 root.append(sections)
 
 general = ET.SubElement(root, "GeneralInfo")
-ET.SubElement(general, "Name").text = "TvWishList 1.4.5 (MP 1.39)"
+ET.SubElement(general, "Name").text = "TvWishList 1.4.6 (MP 1.39)"
 ET.SubElement(general, "Id").text = str(NS)
 ET.SubElement(general, "Author").text = "huha; 1.39 port by gheitmann"
 ET.SubElement(general, "HomePage").text = "https://github.com/gheitmann/TVWishList"
@@ -67,11 +67,13 @@ ET.SubElement(general, "ExtensionDescription").text = (
     "sends e-mail/EventGhost notifications and keeps result messages. Contains the MP client "
     "plugin (TvWishListMP) and the TV Server plugin (TvWishListTV30). Unofficial MediaPortal 1.39 port.")
 ET.SubElement(general, "VersionDescription").text = (
-    "1.4.5.999: MediaPortal 1.39 port of TvWishList 1.4.5 (huha001/TvWishList). Both projects "
-    "(TvWishListMP1.6 client and TvWishList3.0 TV Server plugin) compiled against the 1.39 "
-    "client and TV Server assemblies (.NET 4.7.2, AnyCPU). Client CompatibleVersion set to "
-    "1.39.0.0. Verified: TvWishListMP loads in the 1.39 x64 and x86 clients; the TV Server "
-    "plugin compiles against the 1.39 TV Server libraries (no TV Server test run).")
+    "1.4.6.999: MediaPortal 1.39 port of TvWishList 1.4.5 (huha001/TvWishList), now verified in the real "
+    "MediaPortal 1.39 x64 TV Server service. Fix: TvWishListTV30.Stop() called NamedPipeClientStream.Connect() "
+    "without timeout for its dummy pipe, which blocked TV Server shutdown whenever no pipe server was "
+    "listening (service stayed in STOP_PENDING until killed). Connect(500) now bounds the wait; the TV "
+    "Server stops cleanly in about 0.5 s. TV Server plugin AssemblyVersion 1.4.6.0 (AnyCPU). Both projects "
+    "compiled against the 1.39 assemblies (.NET 4.7.2). Verified: client plugin loads in x64 and x86; TV "
+    "Server plugin loads, starts and stops in TVService x64 v1.39.0.0.")
 ET.SubElement(general, "DevelopmentStatus").text = "Stable"
 ET.SubElement(general, "OnlineLocation")
 ET.SubElement(general, "ReleaseDate").text = "2026-12-15T00:00:00"
