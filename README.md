@@ -16,8 +16,8 @@ This repository is an **unofficial MediaPortal 1.39 port** of TvWishList 1.4.5
 
 | Item | Value |
 |---|---|
-| Version | **1.4.6.999** (upstream assembly 1.4.6.0) |
-| Package | `dist/TVWishList-1.4.6.999-MP139.mpe1` - 12 payload files, 264.445 B, SHA-256 `fba7dc53f0090e28cd7145214dc08a2a74f8dfa84a0f842a39cf50ea9e6630ea` |
+| Version | **1.4.7.0** (upstream assembly 1.4.6.0) |
+| Package | `dist/TVWishList-1.4.7.0-MP139.mpe1` - 12 payload files, 265.220 B, SHA-256 `80bd1a7b99cdd25ed8072ab196247df0a73855d47fa34538d9cd66a1e9adb7d4` |
 | Client plugin | `%Plugins%\Windows\TvWishListMP.dll` - AnyCPU, 217.088 B, .NET 4.7.2 |
 | TV Server plugin | `%TvServerPlugins%\TvWishListTV30.dll` - AnyCPU, 324.608 B |
 | Languages | `%Language%\TVWishListMP\strings_{ca,de,en,es,fr,id,lt,nl,sk,sv}.xml` |
@@ -28,9 +28,12 @@ This repository is an **unofficial MediaPortal 1.39 port** of TvWishList 1.4.5
   (`Gentle.*`, `MySql.Data`, `TvBusinessLayer`, `TvControl`, ...), .NET 4.0 -> 4.7.2,
   `GenerateSerializationAssemblies=Off`.
 - Client `CompatibleVersion("1.39.0.0", "1.1.6.27644")`.
-- New minimal installer (upstream shipped an Install.exe bundle with binaries for
+- Since 1.4.7.0 the package ships only the plugin payload (client DLL, TV Server DLL,
+  10 language files); all `%Skin%` entries were removed and the maintained MediaPortal 1.39
+  skins own the layouts.
+- Minimal installer (upstream shipped an Install.exe bundle with binaries for
   MP 1.0-1.4.5, MP2 and old skins): client plugin, languages, TV Server plugin;
-  version 1.4.6.999, MediaPortal dependency 1.4.0.0 - 1.999 (warning only).
+  MediaPortal dependency 1.4.0.0 - 1.999 (warning only).
 
 ## Verification
 
@@ -51,8 +54,8 @@ Notes:
   gefunden werden".
 - The TV Server plugin compiles against the 1.39 TV Server libraries, but no
   TV Server runtime test was performed (no portable TV Server test setup).
-- Skin files of the package are for the old Blue3/DefaultWide skins; 1.39 skins
-  supply their own `TvWishListMP*.xml`.
+- Skin files of the old package (Blue3/DefaultWide) are gone since 1.4.7.0; the maintained
+  MediaPortal 1.39 skins supply their own `TvWishListMP*.xml`.
 
 Origin and licence: see `NOTICE.md`.
 
@@ -70,3 +73,8 @@ enabled blocked > 2 minutes). The call is now bounded (`Connect(500)`): the serv
 0.5 s (`TvWishList stopped` in its log, `TV Service: stopped`). The TV Server DLL is now built
 AnyCPU (the project default `PlatformTarget x86` caused a `BadImageFormatException` in the x64
 TVService).
+
+## Skins
+
+The package ships only the plugin payload and no `%Skin%` files. The maintained
+MediaPortal 1.39 skins carry this plugin's layouts and media.

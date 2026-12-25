@@ -1,0 +1,77 @@
+{
+  "name": "TvWishList 1.4.7 (MP 1.39)",
+  "id": "2f7f3c1a-8b1e-4e1a-9c3d-5d2f6a7b8c90",
+  "version": [
+    1,
+    4,
+    7,
+    0
+  ],
+  "author": "huha; 1.39 port by gheitmann",
+  "homepage": "https://github.com/gheitmann/TVWishList",
+  "forum_page": "",
+  "description": "TvWishList monitors the EPG against your wish list and records matching broadcasts, sends e-mail/EventGhost notifications and keeps result messages. Contains the MP client plugin (TvWishListMP) and the TV Server plugin (TvWishListTV30).",
+  "release_date": "2026-12-25T00:00:00",
+  "files": [
+    {
+      "local": "packaging/payload/{ec93bfb4-e912-5cec-81b6-1bcfaf64ed9d}-TvWishListMP.dll",
+      "dest": "%Plugins%\\Windows\\TvWishListMP.dll",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{530e9055-9b69-5ba6-ad57-a459b9774289}-strings_ca.xml",
+      "dest": "%Language%\\TVWishListMP\\strings_ca.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{0c342963-bee9-5aec-807e-ebdc59506053}-strings_de.xml",
+      "dest": "%Language%\\TVWishListMP\\strings_de.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{16bf7d28-00f9-5cea-90f1-7b158d73e9be}-strings_en.xml",
+      "dest": "%Language%\\TVWishListMP\\strings_en.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{292b4df0-6b05-5996-8bdb-7baeb5a2b1be}-strings_es.xml",
+      "dest": "%Language%\\TVWishListMP\\strings_es.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{b0680313-5388-5b44-a645-60f20163476b}-strings_fr.xml",
+      "dest": "%Language%\\TVWishListMP\\strings_fr.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{d61151e5-1e3e-57e1-8880-785df81b14ec}-strings_id.xml",
+      "dest": "%Language%\\TVWishListMP\\strings_id.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{3de81896-82c5-50a0-8b0d-4ad3708d50a1}-strings_lt.xml",
+      "dest": "%Language%\\TVWishListMP\\strings_lt.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{3fa84847-5b81-5a53-b5fd-14e429a53791}-strings_nl.xml",
+      "dest": "%Language%\\TVWishListMP\\strings_nl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{9f4dba10-f1ef-5263-8294-ff6768879a9d}-strings_sk.xml",
+      "dest": "%Language%\\TVWishListMP\\strings_sk.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{ab694326-80ec-5245-b0f6-0881d4ee6c45}-strings_sv.xml",
+      "dest": "%Language%\\TVWishListMP\\strings_sv.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{84ccf8bd-88db-5d67-8a68-a6b1c5bf00bf}-TvWishListTV30.dll",
+      "dest": "%TvServerPlugins%\\TvWishListTV30.dll",
+      "update": "AlwaysOverwrite"
+    }
+  ]
+}
